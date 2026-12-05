@@ -1,7 +1,10 @@
 # Asztali Rendszerfigyelő (`sysmon-desktop`)
 
 Könnyűsúlyú, átlátszó, átkattintható asztali rendszerfigyelő Linuxra (Xfce / Ubuntu / Linux Mint / Debian), tálcaikonos vezérléssel:
-- **CPU terhelés szálanként** (és összesítve),
+
+-<img width="305" height="369" alt="image" src="https://github.com/user-attachments/assets/97c613d1-b37d-4039-8902-a45a780788c6" />
+
+ **CPU terhelés szálanként** (és összesítve),
 - **CPU hőmérséklet** (csomag + magonként),
 - **memória (RAM) állapot** (felhasznált, szabad és összes),
 - **tálcaikon** (fehér chip ikon sötétzöld alapon) menüvel: elrejtés/megjelenítés, pozíció, áttetszőség, frissítési időköz, automatikus indítás, kilépés.
