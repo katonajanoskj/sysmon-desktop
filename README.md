@@ -2,7 +2,7 @@
 
 Könnyűsúlyú, átlátszó, átkattintható asztali rendszerfigyelő Linuxra (Xfce / Ubuntu / Linux Mint / Debian), tálcaikonos vezérléssel:
 
--<img width="305" height="369" alt="image" src="https://github.com/user-attachments/assets/97c613d1-b37d-4039-8902-a45a780788c6" />
+<img width="305" height="369" alt="image" src="https://github.com/user-attachments/assets/97c613d1-b37d-4039-8902-a45a780788c6" />
 
  **CPU terhelés szálanként** (és összesítve),
 - **CPU hőmérséklet** (csomag + magonként),
