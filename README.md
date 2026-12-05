@@ -1,4 +1,5 @@
 # Asztali Rendszerfigyelő (`sysmon-desktop`)
+Megjegyzés: A projekt AI-asszisztens segítségével, valós Linux/Xfce környezetben tesztelve készült.
 
 Könnyűsúlyú, átlátszó, átkattintható asztali rendszerfigyelő Linuxra (Xfce / Ubuntu / Linux Mint / Debian), tálcaikonos vezérléssel:
 - **CPU terhelés szálanként** (és összesítve),
