@@ -9,7 +9,7 @@ Könnyűsúlyú, átlátszó, átkattintható asztali rendszerfigyelő Linuxra (
 - **memória (RAM) állapot** (felhasznált, szabad és összes),
 - **tálcaikon** (fehér chip ikon sötétzöld alapon) menüvel: elrejtés/megjelenítés, pozíció, áttetszőség, frissítési időköz, automatikus indítás, kilépés.
 
-## Telepítés `.deb` csomagból (másoknak való megosztáshoz)
+## Telepítés `.deb` csomagból (megosztáshoz)
 
 Grafikusan: dupla kattintás a `dist/sysmon-desktop_1.0.0_all.deb` fájlon (GDebi / Szoftverkezelő).
 
