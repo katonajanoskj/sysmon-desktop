@@ -39,3 +39,7 @@ sysmon-desktop --position top-left --opacity 0.65 --interval 2.0
 sysmon-desktop --mode wallpaper --interval 3.0   # háttérképre rajzoló mód (ikonok alatt)
 sysmon-desktop --no-tray                         # tálcaikon nélkül
 ```
+
+---
+
+*Megjegyzés: A projekt AI-asszisztens segítségével, valós Linux/Xfce környezetben tesztelve készült.*
