@@ -38,7 +38,7 @@ sysmon-desktop
 
 # Hasznos opciók:
 sysmon-desktop --position top-left --opacity 0.65 --interval 2.0
-sysmon-desktop --mode wallpaper --interval 3.0   # háttérképre rajzoló mód (ikonok alatt - erőforrás igényesebb megoldás)
+sysmon-desktop --mode wallpaper --interval 3.0   # háttérképre rajzoló mód (ikonok alatt - erőforrás igényesebb)
 sysmon-desktop --no-tray                         # tálcaikon nélkül
 ```
 
