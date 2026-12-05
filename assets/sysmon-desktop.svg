@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14633E"/>
+      <stop offset="100%" stop-color="#0A3A24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sötétzöld lekerekített alap -->
+  <rect x="2" y="2" width="60" height="60" rx="14" ry="14" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" ry="13.25"
+        fill="none" stroke="#34A870" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Fehér chip lábak (felül, alul, balra, jobbra) -->
+  <g fill="#FFFFFF">
+    <!-- Felül -->
+    <rect x="20.5" y="9" width="3.5" height="7" rx="1.5"/>
+    <rect x="30.25" y="9" width="3.5" height="7" rx="1.5"/>
+    <rect x="40" y="9" width="3.5" height="7" rx="1.5"/>
+    <!-- Alul -->
+    <rect x="20.5" y="48" width="3.5" height="7" rx="1.5"/>
+    <rect x="30.25" y="48" width="3.5" height="7" rx="1.5"/>
+    <rect x="40" y="48" width="3.5" height="7" rx="1.5"/>
+    <!-- Balra -->
+    <rect x="9" y="20.5" width="7" height="3.5" rx="1.5"/>
+    <rect x="9" y="30.25" width="7" height="3.5" rx="1.5"/>
+    <rect x="9" y="40" width="7" height="3.5" rx="1.5"/>
+    <!-- Jobbra -->
+    <rect x="48" y="20.5" width="7" height="3.5" rx="1.5"/>
+    <rect x="48" y="30.25" width="7" height="3.5" rx="1.5"/>
+    <rect x="48" y="40" width="7" height="3.5" rx="1.5"/>
+  </g>
+
+  <!-- Chip külső ház -->
+  <rect x="17" y="17" width="30" height="30" rx="5" ry="5"
+        fill="none" stroke="#FFFFFF" stroke-width="3.6"/>
+
+  <!-- Chip belső mag -->
+  <rect x="24" y="24" width="16" height="16" rx="2.5" ry="2.5" fill="#FFFFFF"/>
+</svg>
